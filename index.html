@@ -109,6 +109,29 @@ h2 .hl{color:var(--oren)}
 .note{margin-top:22px;text-align:center;color:var(--lembut);font-weight:700}
 
 
+
+/* blend arcade */
+.adik{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,#FFF 0,#FFE9F1 100%);border:3px dashed var(--pink);border-radius:20px;padding:12px 14px;margin:0 0 18px;text-decoration:none;color:var(--teks);box-shadow:var(--bayang);max-width:470px;animation:goyang 4s ease-in-out infinite}
+.adik .th{display:flex;flex:none}
+.adik .th img{width:44px;height:44px;border-radius:12px;border:3px solid #fff;object-fit:cover;margin-left:-14px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.adik .th img:first-child{margin-left:0}
+.adik .t{flex:1;font-weight:800;line-height:1.3;font-size:.95rem}
+.adik .t b{color:var(--pink)}
+.adik .t s{color:#999;font-weight:700}
+.adik .go{flex:none;background:var(--pink);color:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:900}
+@keyframes goyang{0%,88%,100%{transform:none}91%{transform:rotate(-1.5deg)}94%{transform:rotate(1.5deg)}97%{transform:rotate(-1deg)}}
+.jalur{background:var(--ungu);padding:12px 0;overflow:hidden;position:relative;display:block;text-decoration:none}
+.jalur .lbl{display:block;text-align:center;color:#fff;font-family:"Baloo 2";font-weight:800;font-size:1.15rem;line-height:1.2;margin-bottom:10px;padding:0 12px}
+.jalur .lbl b{color:var(--kuning)}
+.jalur .trk{display:flex;gap:10px;width:max-content;animation:jalan 38s linear infinite}
+.jalur img{width:64px;height:64px;border-radius:14px;border:3px solid #fff;object-fit:cover;flex:none}
+@keyframes jalan{to{transform:translateX(-50%)}}
+.sticky .p .r{display:block;animation:tukar 6s infinite}
+.sticky .p .r2{position:absolute;left:0;top:0;opacity:0;animation:tukar 6s infinite 3s}
+.sticky .p{position:relative}
+@keyframes tukar{0%,45%{opacity:1;transform:none}50%,95%{opacity:0;transform:translateY(-6px)}100%{opacity:1}}
+@media (max-width:860px){.adik{margin-left:auto;margin-right:auto;text-align:left;flex-wrap:wrap;justify-content:center}.adik .th{width:100%;justify-content:center}.adik .th img{width:52px;height:52px}.adik .t{text-align:center}}
+@media (prefers-reduced-motion:reduce){.jalur .trk,.adik,.sticky .p .r,.sticky .p .r2{animation:none}.sticky .p .r2{display:none}}
 /* arcade */
 .arcade{background:linear-gradient(180deg,#FFF4C2 0,#FFE3EE 100%)}
 .arc-top{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;max-width:980px;margin:0 auto}
@@ -237,6 +260,7 @@ footer b{color:#fff}
         <li>Bonus modul BM, BI, Sains &amp; Tatabahasa (boleh print)</li>
       </ul>
       <div class="harga-mini"><b>RM47</b><span>bayar sekali · tiada bayaran bulanan</span></div>
+      <a class="adik" href="#arcade"><span class="th"><img src="g-capyplay.jpg" alt=""><img src="g-jojo-adventure.jpg" alt=""><img src="g-misi-bobot.jpg" alt=""><img src="g-robo-run.jpg" alt=""></span><span class="t">🎁 Ada adik umur 3–7 tahun? Tambah <b>Wasza Arcade 90+ games</b> cuma <b>+RM19</b> <s>RM35</s></span><span class="go">›</span></a>
       <a class="btn btn-beli js-beli" href="#harga">🛒 Beli Sekarang</a>
     </div>
     <div class="phone">
@@ -246,6 +270,9 @@ footer b{color:#fff}
     </div>
   </div>
 </header>
+
+<!-- ===================== JALUR ARCADE ===================== -->
+<a class="jalur" href="#arcade" aria-label="Lihat Wasza Arcade"><span class="lbl">🎮 Bonus untuk adik: <b>lebih 90 games!</b> Tekan untuk tengok ›</span><div class="trk"><img src="g-jojo-adventure.jpg" alt="" loading="lazy"><img src="g-capyplay.jpg" alt="" loading="lazy"><img src="g-dodo-si-pembina.jpg" alt="" loading="lazy"><img src="g-jojo-math-world.jpg" alt="" loading="lazy"><img src="g-misi-bobot.jpg" alt="" loading="lazy"><img src="g-lola-jurutera-cilik.jpg" alt="" loading="lazy"><img src="g-sifir-hop.jpg" alt="" loading="lazy"><img src="g-robo-run.jpg" alt="" loading="lazy"><img src="g-jojo-misi-penyelamat.jpg" alt="" loading="lazy"><img src="g-dunia-huruf-ceria.jpg" alt="" loading="lazy"><img src="g-belajar-nombor.jpg" alt="" loading="lazy"><img src="g-tower-stack.jpg" alt="" loading="lazy"><img src="g-jojo-adventure.jpg" alt="" loading="lazy"><img src="g-capyplay.jpg" alt="" loading="lazy"><img src="g-dodo-si-pembina.jpg" alt="" loading="lazy"><img src="g-jojo-math-world.jpg" alt="" loading="lazy"><img src="g-misi-bobot.jpg" alt="" loading="lazy"><img src="g-lola-jurutera-cilik.jpg" alt="" loading="lazy"><img src="g-sifir-hop.jpg" alt="" loading="lazy"><img src="g-robo-run.jpg" alt="" loading="lazy"><img src="g-jojo-misi-penyelamat.jpg" alt="" loading="lazy"><img src="g-dunia-huruf-ceria.jpg" alt="" loading="lazy"><img src="g-belajar-nombor.jpg" alt="" loading="lazy"><img src="g-tower-stack.jpg" alt="" loading="lazy"></div></a>
 
 <!-- ===================== MASALAH ===================== -->
 <section class="masalah">
@@ -324,6 +351,29 @@ footer b{color:#fff}
   </div>
 </section>
 
+<!-- ===================== ARCADE ===================== -->
+<section class="arcade" id="arcade">
+  <div class="wrap">
+    <div class="center"><span class="tag">🎮 Untuk adik 3 hingga 7 tahun</span></div>
+    <h2>Abang kakak belajar Math… <span class="hl">adik pun nak main?</span> 😄</h2>
+    <p class="sub"><b>Wasza Arcade</b>: lebih 90 games dalam satu aplikasi untuk adik 3–7 tahun. Main sambil asah minda. Beli sekali dengan Apps Matematik, Arcade cuma <b>RM19</b> (biasa RM35).</p>
+    <div class="arc-top">
+      <div class="arc-vid rv"><video src="arcade.mp4" muted loop playsinline preload="metadata" poster="poster-arcade.jpg"></video></div>
+      <div>
+        <div class="arc-grid rv"><button type="button" data-n="Jojo Adventure!"><img src="g-jojo-adventure.jpg" alt="Jojo Adventure!" loading="lazy"></button><button type="button" data-n="CapyPlay Fun"><img src="g-capyplay.jpg" alt="CapyPlay Fun" loading="lazy"></button><button type="button" data-n="Dodo Si Pembina"><img src="g-dodo-si-pembina.jpg" alt="Dodo Si Pembina" loading="lazy"></button><button type="button" data-n="Jojo Math World"><img src="g-jojo-math-world.jpg" alt="Jojo Math World" loading="lazy"></button><button type="button" data-n="Misi Bobot Senam Minda"><img src="g-misi-bobot.jpg" alt="Misi Bobot Senam Minda" loading="lazy"></button><button type="button" data-n="Lola: Jurutera Cilik"><img src="g-lola-jurutera-cilik.jpg" alt="Lola: Jurutera Cilik" loading="lazy"></button><button type="button" data-n="Muzik Sifir"><img src="g-sifir-hop.jpg" alt="Muzik Sifir" loading="lazy"></button><button type="button" data-n="Robo Run!"><img src="g-robo-run.jpg" alt="Robo Run!" loading="lazy"></button><button type="button" data-n="Jojo: Misi Penyelamat"><img src="g-jojo-misi-penyelamat.jpg" alt="Jojo: Misi Penyelamat" loading="lazy"></button><button type="button" data-n="Dunia Huruf Ceria!"><img src="g-dunia-huruf-ceria.jpg" alt="Dunia Huruf Ceria!" loading="lazy"></button><button type="button" data-n="Belajar Kenal Nombor"><img src="g-belajar-nombor.jpg" alt="Belajar Kenal Nombor" loading="lazy"></button><button type="button" data-n="Susun Menara"><img src="g-tower-stack.jpg" alt="Susun Menara" loading="lazy"></button></div>
+        <p class="arc-hint">👆 Tekan gambar untuk tengok game</p>
+        <p class="arc-more">+ lebih 80 game lagi!</p>
+      </div>
+    </div>
+    <div class="center" style="margin-top:22px"><a class="btn btn-beli" href="#harga">🎁 Nak Combo, jimat RM16</a></div>
+    <div class="arc-pills">
+      <span>🧠 Latih fikiran</span><span>🎯 Fokus &amp; koordinasi</span><span>🔢 Nombor &amp; mengira</span><span>🔤 Huruf &amp; perkataan</span><span>🔒 Kawalan ibu bapa: had masa &amp; PIN</span><span>♾️ Akses selagi platform aktif</span>
+    </div>
+  </div>
+</section>
+
+<div class="gm" id="gm"><div class="in"><img alt=""><h4></h4><p>Salah satu daripada lebih 90 game dalam Wasza Arcade</p><a class="btn btn-beli" href="#harga">🛒 Pilih pakej</a></div></div>
+
 <!-- ===================== CARA ===================== -->
 <section class="cara">
   <div class="wrap">
@@ -338,28 +388,6 @@ footer b{color:#fff}
     <p class="note">💡 Tips: Simpan link akses sebagai ikon di skrin utama telefon supaya senang dibuka.</p>
   </div>
 </section>
-
-<!-- ===================== ARCADE ===================== -->
-<section class="arcade" id="arcade">
-  <div class="wrap">
-    <div class="center"><span class="tag">🎮 Untuk adik 3 hingga 7 tahun</span></div>
-    <h2>Wasza Arcade: <span class="hl">lebih 90 games</span> dalam satu aplikasi</h2>
-    <p class="sub">Main sambil asah minda. Sesuai untuk adik-beradik: Apps Matematik untuk abang dan kakak, Arcade untuk adik.</p>
-    <div class="arc-top">
-      <div class="arc-vid rv"><video src="arcade.mp4" muted loop playsinline preload="metadata" poster="poster-arcade.jpg"></video></div>
-      <div>
-        <div class="arc-grid rv"><button type="button" data-n="Jojo Adventure!"><img src="g-jojo-adventure.jpg" alt="Jojo Adventure!" loading="lazy"></button><button type="button" data-n="CapyPlay Fun"><img src="g-capyplay.jpg" alt="CapyPlay Fun" loading="lazy"></button><button type="button" data-n="Dodo Si Pembina"><img src="g-dodo-si-pembina.jpg" alt="Dodo Si Pembina" loading="lazy"></button><button type="button" data-n="Jojo Math World"><img src="g-jojo-math-world.jpg" alt="Jojo Math World" loading="lazy"></button><button type="button" data-n="Misi Bobot Senam Minda"><img src="g-misi-bobot.jpg" alt="Misi Bobot Senam Minda" loading="lazy"></button><button type="button" data-n="Lola: Jurutera Cilik"><img src="g-lola-jurutera-cilik.jpg" alt="Lola: Jurutera Cilik" loading="lazy"></button><button type="button" data-n="Muzik Sifir"><img src="g-sifir-hop.jpg" alt="Muzik Sifir" loading="lazy"></button><button type="button" data-n="Robo Run!"><img src="g-robo-run.jpg" alt="Robo Run!" loading="lazy"></button><button type="button" data-n="Jojo: Misi Penyelamat"><img src="g-jojo-misi-penyelamat.jpg" alt="Jojo: Misi Penyelamat" loading="lazy"></button><button type="button" data-n="Dunia Huruf Ceria!"><img src="g-dunia-huruf-ceria.jpg" alt="Dunia Huruf Ceria!" loading="lazy"></button><button type="button" data-n="Belajar Kenal Nombor"><img src="g-belajar-nombor.jpg" alt="Belajar Kenal Nombor" loading="lazy"></button><button type="button" data-n="Susun Menara"><img src="g-tower-stack.jpg" alt="Susun Menara" loading="lazy"></button></div>
-        <p class="arc-hint">👆 Tekan gambar untuk tengok game</p>
-        <p class="arc-more">+ lebih 80 game lagi!</p>
-      </div>
-    </div>
-    <div class="arc-pills">
-      <span>🧠 Latih fikiran</span><span>🎯 Fokus &amp; koordinasi</span><span>🔢 Nombor &amp; mengira</span><span>🔤 Huruf &amp; perkataan</span><span>🔒 Kawalan ibu bapa: had masa &amp; PIN</span><span>♾️ Akses selagi platform aktif</span>
-    </div>
-  </div>
-</section>
-
-<div class="gm" id="gm"><div class="in"><img alt=""><h4></h4><p>Salah satu daripada lebih 90 game dalam Wasza Arcade</p><a class="btn btn-beli" href="#harga">🛒 Pilih pakej</a></div></div>
 
 <!-- ===================== HARGA ===================== -->
 <section class="harga" id="harga">
@@ -430,7 +458,7 @@ footer b{color:#fff}
 </footer>
 
 <div class="sticky" id="sticky">
-  <div class="p">RM47<small>atau Combo RM66</small></div>
+  <div class="p"><span class="r">RM47<small>Apps Matematik</small></span><span class="r2">RM66<small>🎁 Combo + Arcade</small></span></div>
   <a class="btn btn-beli" href="#harga">🛒 Pilih Pakej</a>
   <a class="wa-mini js-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm5.8 15.4c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5 1-1.8.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
